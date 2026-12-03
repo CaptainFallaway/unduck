@@ -1,7 +1,8 @@
-FROM node:23-alpine AS build
+FROM node:24-alpine AS build
 
-RUN corepack enable pnpm
+RUN npm install --global pnpm@10.4.1
 
+WORKDIR /app
 COPY package.json pnpm-lock.yaml ./
 RUN pnpm install --frozen-lockfile
 
@@ -10,4 +11,4 @@ RUN pnpm build
 
 FROM rtsp/lighttpd AS prod
 
-COPY --from=build ./dist /var/www/html
+COPY --from=build /app/dist /var/www/html
