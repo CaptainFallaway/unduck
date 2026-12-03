@@ -1,0 +1,7 @@
+[
+  { "t": "t3", "d": "www.t3.chat", "u": "https://www.t3.chat/new?q={{{s}}}" },
+  { "t": "npmx", "d": "npmx.dev", "u": "https://npmx.dev/search?q={{{s}}}" },
+  { "t": "gpt", "d": "chatgpt.com", "u": "https://chatgpt.com/?q={{{s}}}" },
+  { "t": "pp", "d": "perplexity.ai", "u": "https://perplexity.ai/search?q={{{s}}}&copilot=true" },
+  { "t": "cop", "d": "copilot.microsoft.com", "u": "https://www.bing.com/chat?q={{{s}}}&sendquery=1" }
+]
